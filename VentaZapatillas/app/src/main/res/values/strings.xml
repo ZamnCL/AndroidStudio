@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">VentaZapatillas</string>
+    <string name="modelo_zapatillas">Zapatillas Modelo X</string>
+    <string name="selecciona_un_color">Selecciona un color:</string>
+    <string name="blanco">Blanco</string>
+    <string name="negro">Negro</string>
+    <string name="rojo">Rojo</string>
+    <string name="selecciona_la_talla_cm">Selecciona la talla (cm):</string>
+    <string name="m_todo_de_entrega">Método de Entrega:</string>
+    <string name="retiro_en_domicilio_sin_costo">Retiro en domicilio (Sin costo)</string>
+    <string name="entrega_en_valdivia_5000">Entrega en Valdivia ($5000)</string>
+    <string name="direcci_n_de_entrega">Dirección de entrega</string>
+    <string name="n_mero_de_tel_fono">Número de teléfono</string>
+    <string name="comprar">Comprar</string>
+    <string name="comprarbutton">Comprar</string>
+    <string name="texto_boton_comprar">botoncomprar</string>
+    <string name="volver">Volver</string>
+    <string name="resumen_de_la_compra">Resumen de la Compra</string>
+    <string name="texto_boton_volver">Volver</string>
+</resources>
